@@ -1,0 +1,19 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Checkbox > снапшоты состояний: idle / focused / отмеченные > checked 1`] = `
+"[1m[33m▸[32m[x][33m LCL Pressurized[39m[22m
+[90m [ ] MAGI Link[39m
+[37m [32m[x][37m Sync Ratio[39m"
+`;
+
+exports[`Checkbox > снапшоты состояний: idle / focused / отмеченные > focused 1`] = `
+"[1m[33m▸[ ] LCL Pressurized[39m[22m
+[90m [ ] MAGI Link[39m
+[37m [32m[x][37m Sync Ratio[39m"
+`;
+
+exports[`Checkbox > снапшоты состояний: idle / focused / отмеченные > idle 1`] = `
+"[37m [ ] LCL Pressurized[39m
+[90m [ ] MAGI Link[39m
+[37m [32m[x][37m Sync Ratio[39m"
+`;

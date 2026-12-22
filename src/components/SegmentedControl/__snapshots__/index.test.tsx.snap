@@ -1,0 +1,13 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SegmentedControl > снапшоты состояний: idle / focused / active > active-second 1`] = `"[33m[[37m STANDBY [90m│[7m[1m[33m ACTIVE [22m[27m[90m│[37m CRITICAL [33m][39m"`;
+
+exports[`SegmentedControl > снапшоты состояний: idle / focused / active > focused 1`] = `"[33m[[7m[1m STANDBY [22m[27m[90m│[37m ACTIVE [90m│[37m CRITICAL [33m][39m"`;
+
+exports[`SegmentedControl > снапшоты состояний: idle / focused / active > idle 1`] = `"[90m[[7m[1m[33m STANDBY [22m[27m[90m│[37m ACTIVE [90m│[37m CRITICAL [90m][39m"`;
+
+exports[`SegmentedControl > снапшоты тонов активного сегмента > tone-alert 1`] = `"[90m[[7m[1m[31m STANDBY [22m[27m[90m│[37m ACTIVE [90m│[37m CRITICAL [90m][39m"`;
+
+exports[`SegmentedControl > снапшоты тонов активного сегмента > tone-default 1`] = `"[90m[[7m[1m[33m STANDBY [22m[27m[90m│[37m ACTIVE [90m│[37m CRITICAL [90m][39m"`;
+
+exports[`SegmentedControl > снапшоты тонов активного сегмента > tone-mint 1`] = `"[90m[[7m[1m[32m STANDBY [22m[27m[90m│[37m ACTIVE [90m│[37m CRITICAL [90m][39m"`;

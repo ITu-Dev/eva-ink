@@ -1,0 +1,25 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`StatTile > слой ansi > полная плитка 1`] = `
+"[90mSYNC RATIO[2m 同期率[22m[39m
+[1m[32m74.2[22m[90m %[39m
+[90mNOMINAL[39m"
+`;
+
+exports[`StatTile > слой ansi > только значение 1`] = `"[1m[31m139.6[22m[90m °C[39m"`;
+
+exports[`StatTile > слой mono > полная плитка 1`] = `
+"[90mSYNC RATIO[2m 同期率[22m[39m
+[1m[37m74.2[22m[90m %[39m
+[90mNOMINAL[39m"
+`;
+
+exports[`StatTile > слой mono > только значение 1`] = `"[1m[37m139.6[22m[90m °C[39m"`;
+
+exports[`StatTile > слой truecolor > полная плитка 1`] = `
+"[38;2;156;143;134mSYNC RATIO[2m 同期率[22m[39m
+[1m[38;2;94;227;155m74.2[22m[38;2;156;143;134m %[39m
+[38;2;156;143;134mNOMINAL[39m"
+`;
+
+exports[`StatTile > слой truecolor > только значение 1`] = `"[1m[38;2;227;28;24m139.6[22m[38;2;156;143;134m °C[39m"`;

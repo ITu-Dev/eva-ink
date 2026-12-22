@@ -1,0 +1,34 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Badge > слой ansi > default (amber) 1`] = `"[33m[ PRIORITY: AAA ][39m"`;
+
+exports[`Badge > слой ansi > все варианты 1`] = `
+"[33m[ AMBER ][39m
+[34m[ BLUE ][39m
+[32m[ MINT ][39m
+[1m[31m[ EMERGENCY ][39m[22m
+[7m[1m[31m[ RED-PLATE ][39m[22m[27m
+[7m[1m[37m[ MONOLITH ][39m[22m[27m"
+`;
+
+exports[`Badge > слой mono > default (amber) 1`] = `"[37m[ PRIORITY: AAA ][39m"`;
+
+exports[`Badge > слой mono > все варианты 1`] = `
+"[37m[ AMBER ][39m
+[90m[ BLUE ][39m
+[37m[ MINT ][39m
+[1m[37m[ EMERGENCY ][39m[22m
+[7m[1m[37m[ RED-PLATE ][39m[22m[27m
+[7m[1m[37m[ MONOLITH ][39m[22m[27m"
+`;
+
+exports[`Badge > слой truecolor > default (amber) 1`] = `"[38;2;240;135;36m[ PRIORITY: AAA ][39m"`;
+
+exports[`Badge > слой truecolor > все варианты 1`] = `
+"[38;2;240;135;36m[ AMBER ][39m
+[38;2;76;150;255m[ BLUE ][39m
+[38;2;94;227;155m[ MINT ][39m
+[1m[38;2;227;28;24m[ EMERGENCY ][39m[22m
+[7m[1m[38;2;227;28;24m[ RED-PLATE ][39m[22m[27m
+[7m[1m[38;2;244;232;220m[ MONOLITH ][39m[22m[27m"
+`;

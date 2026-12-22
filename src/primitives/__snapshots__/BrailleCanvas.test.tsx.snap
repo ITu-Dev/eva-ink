@@ -1,0 +1,16 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`BrailleCanvas > компонент рендерит синус (mono) — снапшот 1`] = `
+"[37m ⡠⠔⠉⠉⠑⠤⡀        [39m
+[37m⠌      ⠈⢂      ⢀[39m
+[37m         ⠑⠢⣀⣀⡠⠒⠁[39m"
+`;
+
+exports[`renderBraille > синус на растре — снапшот 1`] = `
+[
+  "  ⢀⠤⠒⠉⠉⠑⠢⢄              ",
+  "⢀⠔⠁       ⠑⢄⡀           ",
+  "⠁           ⠈⠢⡀       ⡠⠊",
+  "              ⠈⠒⠤⣀⣀⡠⠔⠊  ",
+]
+`;

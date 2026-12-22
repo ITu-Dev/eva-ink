@@ -1,0 +1,9 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`PhasePlot > веер двух каналов (mono) — снапшот 1`] = `
+"[37mPHASE CONVERGENCE[90m 位相収束[39m           [90mOFFSET Δφ °[39m
+[90m  LINK A[39m [37m───────[39m
+[90m  LINK B[39m [37m────────[39m     [37m╲[39m
+         [90m─────────────[37m┃[90m═════[37m█[90m═════[37m┃[90m─────────────[39m
+         [90m−90[39m  [90m−60[39m    [90m−30[39m   [1m[90m±0[39m[22m    [90m+30[39m    [90m+60[39m  [90m+90[39m"
+`;

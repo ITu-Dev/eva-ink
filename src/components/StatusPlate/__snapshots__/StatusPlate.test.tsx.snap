@@ -1,0 +1,22 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`StatusPlate > слой ansi > все тона с дефолтными подписями 1`] = `
+"[90m[ STANDBY ][39m
+[32m[ NOMINAL ][39m
+[33m[ WARNING ][39m
+[7m[1m[31m[ ALERT ][39m[22m[27m"
+`;
+
+exports[`StatusPlate > слой mono > все тона с дефолтными подписями 1`] = `
+"[90m[ STANDBY ][39m
+[37m[ NOMINAL ][39m
+[37m[ WARNING ][39m
+[7m[1m[37m[ ALERT ][39m[22m[27m"
+`;
+
+exports[`StatusPlate > слой truecolor > все тона с дефолтными подписями 1`] = `
+"[38;2;156;143;134m[ STANDBY ][39m
+[38;2;94;227;155m[ NOMINAL ][39m
+[38;2;240;135;36m[ WARNING ][39m
+[7m[1m[38;2;227;28;24m[ ALERT ][39m[22m[27m"
+`;

@@ -1,0 +1,9 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Switch > снапшоты состояний: off / on / focused / disabled > disabled 1`] = `"[90m[[1m ON [22m][39m"`;
+
+exports[`Switch > снапшоты состояний: off / on / focused / disabled > focused 1`] = `"[33m[[1m OFF [22m][39m"`;
+
+exports[`Switch > снапшоты состояний: off / on / focused / disabled > off 1`] = `"[90m[[37m OFF [90m][39m"`;
+
+exports[`Switch > снапшоты состояний: off / on / focused / disabled > on 1`] = `"[90m[[7m[1m[32m ON [22m[27m[90m][39m"`;

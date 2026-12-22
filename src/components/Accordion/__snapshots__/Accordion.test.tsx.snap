@@ -1,0 +1,34 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Accordion > слой ansi > все закрыты 1`] = `
+"[37m▶ SECTION A[39m
+[37m▶ SECTION B[39m"
+`;
+
+exports[`Accordion > слой ansi > одна панель открыта 1`] = `
+"[37m▼ SECTION A[39m
+  BODY A
+[37m▶ SECTION B[39m"
+`;
+
+exports[`Accordion > слой mono > все закрыты 1`] = `
+"[37m▶ SECTION A[39m
+[37m▶ SECTION B[39m"
+`;
+
+exports[`Accordion > слой mono > одна панель открыта 1`] = `
+"[37m▼ SECTION A[39m
+  BODY A
+[37m▶ SECTION B[39m"
+`;
+
+exports[`Accordion > слой truecolor > все закрыты 1`] = `
+"[38;2;244;232;220m▶ SECTION A[39m
+[38;2;244;232;220m▶ SECTION B[39m"
+`;
+
+exports[`Accordion > слой truecolor > одна панель открыта 1`] = `
+"[38;2;244;232;220m▼ SECTION A[39m
+  BODY A
+[38;2;244;232;220m▶ SECTION B[39m"
+`;

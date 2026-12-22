@@ -1,0 +1,13 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`HazardRow > слой ansi > blocks 1`] = `"[31m▓[90m░[31m▓[90m░[31m▓[90m░[31m▓[90m░[39m"`;
+
+exports[`HazardRow > слой ansi > slashes 1`] = `"[31m╱╱╱╱╱╱╱╱[39m"`;
+
+exports[`HazardRow > слой mono > blocks 1`] = `"[37m▓[30m░[37m▓[30m░[37m▓[30m░[37m▓[30m░[39m"`;
+
+exports[`HazardRow > слой mono > slashes 1`] = `"[37m╱╱╱╱╱╱╱╱[39m"`;
+
+exports[`HazardRow > слой truecolor > blocks 1`] = `"[38;2;227;28;24m▓[38;2;18;9;10m░[38;2;227;28;24m▓[38;2;18;9;10m░[38;2;227;28;24m▓[38;2;18;9;10m░[38;2;227;28;24m▓[38;2;18;9;10m░[39m"`;
+
+exports[`HazardRow > слой truecolor > slashes 1`] = `"[38;2;227;28;24m╱╱╱╱╱╱╱╱[39m"`;

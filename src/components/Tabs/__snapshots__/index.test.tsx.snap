@@ -1,0 +1,16 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Tabs > снапшоты состояний: idle / focused / переключено > focused 1`] = `
+"[33m‹ [7m[1m 01 FEED [22m[27m[39m [37m 02 SYNC [39m [90m 03 MAGI [39m [37m 04 LOG [33m ›[39m
+Feed panel"
+`;
+
+exports[`Tabs > снапшоты состояний: idle / focused / переключено > idle 1`] = `
+"[7m[1m[33m 01 FEED [39m[22m[27m [37m 02 SYNC [39m [90m 03 MAGI [39m [37m 04 LOG [39m
+Feed panel"
+`;
+
+exports[`Tabs > снапшоты состояний: idle / focused / переключено > tab-2 1`] = `
+"[33m‹ [37m 01 FEED [39m [7m[1m[33m 02 SYNC [39m[22m[27m [90m 03 MAGI [39m [37m 04 LOG [33m ›[39m
+Sync panel"
+`;

@@ -1,0 +1,73 @@
+{
+  "name": "eva-ink",
+  "version": "0.1.0",
+  "description": "Terminal UI kit for ink (React for CLIs) in the style of NERV/MAGI interfaces inspired by Evangelion",
+  "keywords": [
+    "ink",
+    "cli",
+    "tui",
+    "react",
+    "terminal",
+    "ui-kit",
+    "evangelion",
+    "nerv"
+  ],
+  "author": "eva-ink contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/<your-org>/eva-ink.git"
+  },
+  "homepage": "https://github.com/<your-org>/eva-ink#readme",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./theme": {
+      "types": "./dist/theme/index.d.ts",
+      "import": "./dist/theme/index.js",
+      "require": "./dist/theme/index.cjs"
+    },
+    "./sync": {
+      "types": "./dist/sync/index.d.ts",
+      "import": "./dist/sync/index.js",
+      "require": "./dist/sync/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "ink": ">=4",
+    "react": ">=18"
+  },
+  "dependencies": {
+    "ink-text-input": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.4",
+    "ink": "^8.0.0",
+    "ink-testing-library": "^4.0.0",
+    "react": "^19.3.1",
+    "react-devtools-core": "^8.0.1",
+    "tsup": "^9.0.0",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

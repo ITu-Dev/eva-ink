@@ -1,0 +1,22 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Collapsible > слой ansi > закрыт 1`] = `"[37m▶ CLASSIFIED[39m"`;
+
+exports[`Collapsible > слой ansi > открыт (defaultOpen) 1`] = `
+"[37m▼ CLASSIFIED[39m
+  ENTRY PLUG DEPTH: 14.2m"
+`;
+
+exports[`Collapsible > слой mono > закрыт 1`] = `"[37m▶ CLASSIFIED[39m"`;
+
+exports[`Collapsible > слой mono > открыт (defaultOpen) 1`] = `
+"[37m▼ CLASSIFIED[39m
+  ENTRY PLUG DEPTH: 14.2m"
+`;
+
+exports[`Collapsible > слой truecolor > закрыт 1`] = `"[38;2;244;232;220m▶ CLASSIFIED[39m"`;
+
+exports[`Collapsible > слой truecolor > открыт (defaultOpen) 1`] = `
+"[38;2;244;232;220m▼ CLASSIFIED[39m
+  ENTRY PLUG DEPTH: 14.2m"
+`;

@@ -1,0 +1,16 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Tooltip > слой ansi > триггер + строка-подсказка 1`] = `
+"◆ RELAY-2
+[90mUplink 2 Gb/s[39m"
+`;
+
+exports[`Tooltip > слой mono > триггер + строка-подсказка 1`] = `
+"◆ RELAY-2
+[90mUplink 2 Gb/s[39m"
+`;
+
+exports[`Tooltip > слой truecolor > триггер + строка-подсказка 1`] = `
+"◆ RELAY-2
+[38;2;156;143;134mUplink 2 Gb/s[39m"
+`;

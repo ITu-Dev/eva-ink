@@ -1,0 +1,7 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ToggleGroup > снапшоты состояний: idle / focused / нажат > focused 1`] = `"[1m[33m[ 01 AMYGDALA ][39m[22m [90m[ 05 A10 SYNAPSE ][39m [37m[ 08 MOTOR CORTEX ][39m"`;
+
+exports[`ToggleGroup > снапшоты состояний: idle / focused / нажат > idle 1`] = `"[37m[ 01 AMYGDALA ][39m [90m[ 05 A10 SYNAPSE ][39m [37m[ 08 MOTOR CORTEX ][39m"`;
+
+exports[`ToggleGroup > снапшоты состояний: idle / focused / нажат > pressed 1`] = `"[7m[1m[33m[ 01 AMYGDALA ][39m[22m[27m [90m[ 05 A10 SYNAPSE ][39m [37m[ 08 MOTOR CORTEX ][39m"`;

@@ -1,0 +1,22 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Radio > снапшоты состояний: idle / focused / выбрано > focused 1`] = `
+"[37m ( ) Internal Battery[39m
+[1m[33m▸[32m(●)[33m External Feed[39m[22m
+[90m ( ) Auxiliary[39m
+[37m ( ) Dummy Plug[39m"
+`;
+
+exports[`Radio > снапшоты состояний: idle / focused / выбрано > idle-selected 1`] = `
+"[37m ( ) Internal Battery[39m
+[37m [32m(●)[37m External Feed[39m
+[90m ( ) Auxiliary[39m
+[37m ( ) Dummy Plug[39m"
+`;
+
+exports[`Radio > снапшоты состояний: idle / focused / выбрано > moved 1`] = `
+"[37m ( ) Internal Battery[39m
+[37m ( ) External Feed[39m
+[90m ( ) Auxiliary[39m
+[1m[33m▸[32m(●)[33m Dummy Plug[39m[22m"
+`;
