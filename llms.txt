@@ -1,0 +1,41 @@
+# eva-ink
+
+> Terminal UI kit for [ink](https://github.com/vadimdemedes/ink) (React for CLIs) in the style of NERV/MAGI interfaces inspired by Neon Genesis Evangelion: box-drawing frames with chamfered corners and hazard stripes, braille oscilloscopes, seven-segment countdowns, alert strobes, and Japanese glosses — rendered with nothing but `Box`, `Text`, and character graphics.
+
+42 components (a faithful port of the EVA-UI component API), 3 themes (`original`, `original-light`, `mono`) with truecolor / ANSI-16 / mono color layers, a keyboard focus contract, a sync model for telemetry widgets, and all animation on a single shared 500 ms beat timer. Peer dependencies: `ink >= 4`, `react >= 18`; the only runtime dependency is `ink-text-input`.
+
+## Quickstart
+
+```bash
+npm install eva-ink ink react
+```
+
+```tsx
+import React from 'react';
+import { render } from 'ink';
+import { EvaShell, Button, StatTile } from 'eva-ink';
+
+function App() {
+  return (
+    <EvaShell title="NERV" gloss="指令所">
+      <StatTile label="SYNC RATE" labelJp="同期率" value="41.3%" tone="ok" />
+      <Button variant="primary" label="EXECUTE" onClick={() => process.exit(0)} />
+    </EvaShell>
+  );
+}
+
+render(<App />);
+```
+
+Run the full demo console: `npx tsx examples/command-center.tsx`.
+
+## Docs
+
+- [README.md](https://github.com/ITu-Dev/eva-ink/blob/main/README.md): features, themes, full component gallery, quickstart, development commands
+- [docs/DESIGN.md](https://github.com/ITu-Dev/eva-ink/blob/main/docs/DESIGN.md): architecture, theming layers, focus contract, beat/animation model, sync model, testing rules
+- [CONTRIBUTING.md](https://github.com/ITu-Dev/eva-ink/blob/main/CONTRIBUTING.md): contribution workflow
+- [AGENTS.md](https://github.com/ITu-Dev/eva-ink/blob/main/AGENTS.md): conventions and rules for AI coding agents
+
+## Examples
+
+- [examples/command-center.tsx](https://github.com/ITu-Dev/eva-ink/blob/main/examples/command-center.tsx): NERV command console demo with all 42 components
