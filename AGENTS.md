@@ -32,8 +32,9 @@ src/
     <ComponentName>/  # index.tsx + index.test.tsx — one folder per component
 examples/
   command-center.tsx  # demo console with all components (npx tsx ...)
-site/                 # demo site (not the package)
+site/                 # catalog site builder: node site/build.mjs → docs/ (not the package)
 docs/DESIGN.md        # architecture and porting rules — read before big changes
+docs/index.html       # generated component catalog for GitHub Pages — do not edit by hand
 ```
 
 ## Commands

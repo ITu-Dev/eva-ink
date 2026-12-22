@@ -48,6 +48,7 @@
   ],
   "scripts": {
     "build": "tsup",
+    "build:site": "node site/build.mjs",
     "dev": "tsup --watch",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
