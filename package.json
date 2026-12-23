@@ -1,6 +1,6 @@
 {
   "name": "eva-ink",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Terminal UI kit for ink (React for CLIs) in the style of NERV/MAGI interfaces inspired by Evangelion",
   "keywords": [
     "ink",
