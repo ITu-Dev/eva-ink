@@ -19,10 +19,13 @@
 [![npm version](https://img.shields.io/npm/v/eva-ink)](https://www.npmjs.com/package/eva-ink)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![tests](https://img.shields.io/badge/tests-vitest-brightgreen)](#development)
+[![live component catalog](https://img.shields.io/badge/demo-live%20catalog-orange)](https://itu-dev.github.io/eva-ink/)
 
 ## What is it
 
 **eva-ink** is a terminal UI kit for [ink](https://github.com/vadimdemedes/ink) (React for CLIs) in the style of NERV / MAGI interfaces inspired by Neon Genesis Evangelion: box-drawing frames with chamfered corners and hazard stripes, braille oscilloscopes, seven-segment countdowns, alert strobes, and Japanese glosses — all rendered with nothing but `Box`, `Text`, and character graphics.
+
+**Live demo — component catalog with rendered frames in all themes: [itu-dev.github.io/eva-ink](https://itu-dev.github.io/eva-ink/)**
 
 ## Features
 

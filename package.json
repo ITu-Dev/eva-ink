@@ -16,9 +16,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/<your-org>/eva-ink.git"
+    "url": "git+https://github.com/ITu-Dev/eva-ink.git"
   },
-  "homepage": "https://github.com/<your-org>/eva-ink#readme",
+  "homepage": "https://itu-dev.github.io/eva-ink/",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
